@@ -1,6 +1,3 @@
-[## Hi there 👋
-
-[<!--
 # Alysson Gecozo
 **Full Stack Developer**
 
@@ -109,5 +106,3 @@ Canva, Adobe Photoshop, MS Word, MS PowerPoint, MS Excel
 </p>
 
 
--->](https://github.com/ysonaaa)
-](https://github.com/ysonaaa)
